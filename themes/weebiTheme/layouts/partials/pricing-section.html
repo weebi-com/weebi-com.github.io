@@ -8,87 +8,76 @@
         </div>
       </div>
 
-      <div class="pricing-table-scroll" data-pricing-scroll>
-        <button type="button" class="pricing-scroll-btn pricing-scroll-btn--prev" aria-label="{{ T "pricing_scroll_prev" }}" hidden>
-          <i class="bi bi-chevron-left" aria-hidden="true"></i>
-        </button>
-        <div class="table-responsive pricing-table-wrapper pricing-table-wrapper--2-plans" tabindex="0" role="region" aria-label="{{ T "pricing_table_aria" }}">
-          <table class="table pricing-table mb-0">
-            <thead>
-              <tr>
-                <th scope="col" class="pricing-feature-col pricing-feature-col--corner">
-                  <span class="pricing-feature-col-label">{{ T "pricing_table_feature" }}</span>
-                </th>
-                <th scope="col" class="pricing-plan-col pricing-plan-col--solo">
-                  <div class="pricing-plan-header">{{ T "pricing_table_solo_cloud" }}</div>
-                </th>
-                <th scope="col" class="pricing-plan-col pricing-plan-col--premium">
-                  <div class="pricing-plan-header">{{ T "pricing_table_premium" }}</div>
-                </th>
-              </tr>
-              <tr class="pricing-price-row">
-                {{ partial "pricing/feature-label.html" (dict "icon" "tag-fill" "key" "pricing_feature_price") }}
-                <td class="pricing-plan-cell pricing-price-cell text-center pricing-plan-cell--solo">
-                  <div class="pricing-price-cell-inner">
-                    <span class="price-amount fw-bold">{{ T "pricing_solo_cloud_price" }}</span>
-                  </div>
-                </td>
-                <td class="pricing-plan-cell pricing-price-cell text-center pricing-plan-cell--premium" id="pricing-premium-price" data-default-value="{{ T "pricing_premium_price_value" }}" data-default-currency="{{ T "pricing_premium_price_currency" }}" data-payment-terms="{{ T "pricing_payment_terms" }}" data-unavailable="{{ T "pricing_license_unavailable" }}" data-unavailable-reason="{{ T "pricing_license_unavailable_reason" }}">
-                  <div class="price-amount fw-bold">
-                    <span class="price-value">{{ T "pricing_premium_price_value" }}</span><span class="price-currency"> {{ T "pricing_premium_price_currency" }}</span><span class="price-license-suffix">{{ T "pricing_price_license_suffix" }}</span>
-                  </div>
-                  <div class="small fw-normal price-payment-terms">{{ T "pricing_payment_terms" }}</div>
-                </td>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                {{ partial "pricing/feature-label.html" (dict "icon" "people-fill" "key" "pricing_feature_users") }}
-                {{ partial "pricing/cell-text.html" (dict "text" (printf "%s %s" (T "pricing_solo_cloud_users") (T "utilisateur_singular")) "class" "pricing-plan-cell--solo") }}
-                {{ partial "pricing/cell-text.html" (dict "text" (T "pricing_premium_users") "class" "pricing-plan-cell--premium") }}
-              </tr>
-              <tr>
-                {{ partial "pricing/feature-label.html" (dict "icon" "wifi-off" "key" "pricing_feature_offline") }}
-                {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--solo") }}
-                {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--premium") }}
-              </tr>
-              <tr>
-                {{ partial "pricing/feature-label.html" (dict "icon" "cloud-check-fill" "key" "pricing_feature_backup") }}
-                {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--solo") }}
-                {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--premium") }}
-              </tr>
-              <tr>
-                {{ partial "pricing/feature-label.html" (dict "icon" "graph-up-arrow" "key" "pricing_feature_dashboard") }}
-                {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--solo") }}
-                {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--premium") }}
-              </tr>
-              <tr>
-                {{ partial "pricing/feature-label.html" (dict "icon" "binoculars-fill" "key" "pricing_feature_remote") }}
-                {{ partial "pricing/cell-no.html" (dict "class" "pricing-plan-cell--solo") }}
-                {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--premium") }}
-              </tr>
-              <tr>
-                {{ partial "pricing/feature-label.html" (dict "icon" "shop" "key" "pricing_feature_multi") }}
-                {{ partial "pricing/cell-no.html" (dict "class" "pricing-plan-cell--solo") }}
-                {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--premium") }}
-              </tr>
-              <tr>
-                {{ partial "pricing/feature-label.html" (dict "icon" "cpu-fill" "key" "pricing_feature_advanced_dashboard") }}
-                {{ partial "pricing/cell-no.html" (dict "class" "pricing-plan-cell--solo") }}
-                {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--premium") }}
-              </tr>
-              <tr>
-                {{ partial "pricing/feature-label.html" (dict "icon" "headset" "key" "pricing_feature_assistance") }}
-                {{ partial "pricing/cell-text.html" (dict "text" (T "pricing_solo_assistance") "class" "pricing-plan-cell--solo") }}
-                {{ partial "pricing/cell-text.html" (dict "text" (T "pricing_premium_assistance") "class" "pricing-plan-cell--premium") }}
-              </tr>
-            </tbody>
-          </table>
+      <div class="pricing-compare" role="region" aria-label="{{ T "pricing_table_aria" }}">
+        <div class="pricing-row pricing-row--plans">
+          <div class="pricing-row-label" aria-hidden="true"></div>
+          <div class="pricing-plan-cell pricing-plan-cell--solo pricing-plan-cell--head">
+            <div class="pricing-plan-header">{{ T "pricing_table_solo_cloud" }}</div>
+          </div>
+          <div class="pricing-plan-cell pricing-plan-cell--premium pricing-plan-cell--head">
+            <div class="pricing-plan-header">{{ T "pricing_table_premium" }}</div>
+          </div>
         </div>
-        <button type="button" class="pricing-scroll-btn pricing-scroll-btn--next" aria-label="{{ T "pricing_scroll_next" }}" hidden>
-          <i class="bi bi-chevron-right" aria-hidden="true"></i>
-        </button>
-        <p class="pricing-scroll-hint text-center mb-0">{{ T "pricing_scroll_hint" }}</p>
+
+        <div class="pricing-row">
+          {{ partial "pricing/feature-label.html" (dict "icon" "tag-fill" "key" "pricing_feature_price") }}
+          <div class="pricing-plan-cell pricing-price-cell text-center pricing-plan-cell--solo">
+            <span class="pricing-plan-kicker">{{ T "pricing_table_solo_cloud" }}</span>
+            <div class="pricing-price-cell-inner">
+              <span class="price-amount fw-bold">{{ T "pricing_solo_cloud_price" }}</span>
+            </div>
+          </div>
+          <div class="pricing-plan-cell pricing-price-cell text-center pricing-plan-cell--premium" id="pricing-premium-price" data-default-value="{{ T "pricing_premium_price_value" }}" data-default-currency="{{ T "pricing_premium_price_currency" }}" data-payment-terms="{{ T "pricing_payment_terms" }}" data-unavailable="{{ T "pricing_license_unavailable" }}" data-unavailable-reason="{{ T "pricing_license_unavailable_reason" }}">
+            <span class="pricing-plan-kicker">{{ T "pricing_table_premium" }}</span>
+            <div class="pricing-price-cell-inner">
+              <div class="price-amount fw-bold">
+                <span class="price-value">{{ T "pricing_premium_price_value" }}</span><span class="price-currency"> {{ T "pricing_premium_price_currency" }}</span><span class="price-license-suffix">{{ T "pricing_price_license_suffix" }}</span>
+              </div>
+              <div class="small fw-normal price-payment-terms">{{ T "pricing_payment_terms" }}</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="pricing-row">
+          {{ partial "pricing/feature-label.html" (dict "icon" "people-fill" "key" "pricing_feature_users") }}
+          {{ partial "pricing/cell-text.html" (dict "text" (printf "%s %s" (T "pricing_solo_cloud_users") (T "utilisateur_singular")) "class" "pricing-plan-cell--solo" "plan" (T "pricing_table_solo_cloud")) }}
+          {{ partial "pricing/cell-text.html" (dict "text" (T "pricing_premium_users") "class" "pricing-plan-cell--premium" "plan" (T "pricing_table_premium")) }}
+        </div>
+        <div class="pricing-row">
+          {{ partial "pricing/feature-label.html" (dict "icon" "wifi-off" "key" "pricing_feature_offline") }}
+          {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--solo" "plan" (T "pricing_table_solo_cloud")) }}
+          {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--premium" "plan" (T "pricing_table_premium")) }}
+        </div>
+        <div class="pricing-row">
+          {{ partial "pricing/feature-label.html" (dict "icon" "cloud-check-fill" "key" "pricing_feature_backup") }}
+          {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--solo" "plan" (T "pricing_table_solo_cloud")) }}
+          {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--premium" "plan" (T "pricing_table_premium")) }}
+        </div>
+        <div class="pricing-row">
+          {{ partial "pricing/feature-label.html" (dict "icon" "graph-up-arrow" "key" "pricing_feature_dashboard") }}
+          {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--solo" "plan" (T "pricing_table_solo_cloud")) }}
+          {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--premium" "plan" (T "pricing_table_premium")) }}
+        </div>
+        <div class="pricing-row">
+          {{ partial "pricing/feature-label.html" (dict "icon" "binoculars-fill" "key" "pricing_feature_remote") }}
+          {{ partial "pricing/cell-no.html" (dict "class" "pricing-plan-cell--solo" "plan" (T "pricing_table_solo_cloud")) }}
+          {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--premium" "plan" (T "pricing_table_premium")) }}
+        </div>
+        <div class="pricing-row">
+          {{ partial "pricing/feature-label.html" (dict "icon" "shop" "key" "pricing_feature_multi") }}
+          {{ partial "pricing/cell-no.html" (dict "class" "pricing-plan-cell--solo" "plan" (T "pricing_table_solo_cloud")) }}
+          {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--premium" "plan" (T "pricing_table_premium")) }}
+        </div>
+        <div class="pricing-row">
+          {{ partial "pricing/feature-label.html" (dict "icon" "cpu-fill" "key" "pricing_feature_advanced_dashboard") }}
+          {{ partial "pricing/cell-no.html" (dict "class" "pricing-plan-cell--solo" "plan" (T "pricing_table_solo_cloud")) }}
+          {{ partial "pricing/cell-yes.html" (dict "class" "pricing-plan-cell--premium" "plan" (T "pricing_table_premium")) }}
+        </div>
+        <div class="pricing-row">
+          {{ partial "pricing/feature-label.html" (dict "icon" "headset" "key" "pricing_feature_assistance") }}
+          {{ partial "pricing/cell-text.html" (dict "text" (T "pricing_solo_assistance") "class" "pricing-plan-cell--solo" "plan" (T "pricing_table_solo_cloud")) }}
+          {{ partial "pricing/cell-text.html" (dict "text" (T "pricing_premium_assistance") "class" "pricing-plan-cell--premium" "plan" (T "pricing_table_premium")) }}
+        </div>
       </div>
 
       <p class="text-center mb-3 small pricing-license-note">{{ T "pricing_license_note" }}</p>
@@ -97,14 +86,23 @@
       </div>
 
       <div class="pricing-addon" aria-label="{{ T "pricing_addon_aria" }}">
-        <div class="pricing-addon-eyebrow">{{ T "pricing_addon_eyebrow" }}</div>
-        <div class="pricing-addon-title">{{ T "pricing_addon_title" }}</div>
-        <p class="pricing-addon-subtitle mb-0">{{ T "pricing_addon_subtitle" }}</p>
-        <div class="pricing-addon-price" id="pricing-syscohada-price" data-default-value="{{ T "pricing_syscohada_price_value" }}" data-default-currency="{{ T "pricing_syscohada_price_currency" }}" data-payment-terms="{{ T "pricing_syscohada_payment_terms" }}">
-          <span class="price-amount fw-bold">
-            <span class="price-value">{{ T "pricing_syscohada_price_value" }}</span><span class="price-currency"> {{ T "pricing_syscohada_price_currency" }}</span>
-          </span>
-          <span class="pricing-addon-terms">{{ T "pricing_syscohada_payment_terms" }}</span>
+        <div class="pricing-row pricing-row--addon">
+          <div class="pricing-row-label">
+            <div class="pricing-addon-eyebrow">{{ T "pricing_addon_eyebrow" }}</div>
+            <span class="pricing-feature-label">
+              <i class="bi bi-journal-text pricing-feature-icon" aria-hidden="true"></i>
+              <span class="pricing-feature-label-text">{{ T "pricing_addon_title" }}</span>
+            </span>
+            <div class="pricing-feature-hint">{{ T "pricing_addon_subtitle" }}</div>
+          </div>
+          <div class="pricing-plan-cell pricing-plan-cell--premium pricing-price-cell" id="pricing-syscohada-price" data-default-value="{{ T "pricing_syscohada_price_value" }}" data-default-currency="{{ T "pricing_syscohada_price_currency" }}" data-payment-terms="{{ T "pricing_syscohada_payment_terms" }}">
+            <div class="pricing-price-cell-inner">
+              <div class="price-amount fw-bold">
+                <span class="price-value">{{ T "pricing_syscohada_price_value" }}</span><span class="price-currency"> {{ T "pricing_syscohada_price_currency" }}</span>
+              </div>
+              <div class="fw-normal price-payment-terms">{{ T "pricing_syscohada_payment_terms" }}</div>
+            </div>
+          </div>
         </div>
       </div>
 

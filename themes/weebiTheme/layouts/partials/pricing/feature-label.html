@@ -1,7 +1,7 @@
 {{- $icon := .icon -}}
 {{- $key := .key -}}
 {{- $hint := .hint | default "" -}}
-<th scope="row" class="pricing-feature-cell">
+<div class="pricing-row-label">
   <span class="pricing-feature-label">
     <i class="bi bi-{{ $icon }} pricing-feature-icon" aria-hidden="true"></i>
     <span class="pricing-feature-label-text">{{ T $key }}</span>
@@ -9,4 +9,4 @@
   {{- with $hint }}
   <div class="pricing-feature-hint">{{ T . }}</div>
   {{- end }}
-</th>
+</div>

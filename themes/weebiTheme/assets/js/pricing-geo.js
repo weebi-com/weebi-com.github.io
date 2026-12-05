@@ -129,10 +129,13 @@ function getUnavailableReason(priceElement) {
 }
 
 function showUnavailable(priceElement) {
-  const priceCell = priceElement.closest('td');
+  const priceCell = priceElement.classList.contains('pricing-plan-cell')
+    ? priceElement
+    : priceElement.closest('.pricing-plan-cell');
   if (!priceCell) return;
 
-  priceCell.innerHTML = `
+  const target = priceCell.querySelector('.pricing-price-cell-inner') || priceCell;
+  target.innerHTML = `
     <div class="pricing-unavailable-wrapper">
       <div class="pricing-unavailable-text fw-bold">${getUnavailableText(priceElement)}</div>
       <div class="pricing-unavailable-reason small mt-2">${getUnavailableReason(priceElement)}</div>

@@ -1,3 +1,4 @@
-<td class="pricing-plan-cell text-center{{ with .class }} {{ . }}{{ end }}">
+<div class="pricing-plan-cell text-center{{ with .class }} {{ . }}{{ end }}">
+  {{- with .plan }}<span class="pricing-plan-kicker">{{ . }}</span>{{- end }}
   <span class="pricing-cell-text pricing-cell-text--yes" aria-label="{{ T "pricing_included" }}">✓</span>
-</td>
+</div>
