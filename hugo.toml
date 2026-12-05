@@ -558,3 +558,11 @@ defaultContentLanguageInSubdir = true
     languageName = 'Vietnamese'
     [languages.vi.params]
       Description = "Weebi là ứng dụng máy tính tiền được thiết kế tại Dakar để theo dõi doanh số, tồn kho và công nợ khách hàng."
+  [languages.zh]
+    languageCode = 'zh-CN'
+    title = 'Weebi: 隐私政策'
+    contentDir = 'content/zh'
+    disabled = false
+    languageName = 'Chinese'
+    [languages.zh.params]
+      Description = "Weebi 的隐私政策"

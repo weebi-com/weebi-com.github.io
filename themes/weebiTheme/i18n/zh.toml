@@ -1,0 +1,356 @@
+# Chinese (zh-CN)
+# Translation verified and consistent
+
+# header
+
+videos = "演示视频"
+price = "价格"
+our_customers = "我们的客户"
+faq = "指南"
+contact = "联系"
+language = "语言"
+contact_email = "发送邮件"
+contact_whatsapp = "WhatsApp"
+contact_view_all = "查看全部联系方式"
+contact_representatives_title = "独家代表"
+rep_country_mali = "马里"
+rep_country_guinea = "几内亚"
+blog = "博客"
+changelog = "应用更新日志"
+changelog_see_all = "查看完整历史"
+changelog_toc = "目录"
+changelog_toc_label = "按年份的目录"
+download = "下载"
+
+# home
+
+site_title = "达喀尔的销售、库存与客户账户"
+site_description = "Weebi 是一款在达喀尔设计的收银应用，用于跟踪销售、库存和客户账户。"
+
+open_source = "开源"
+open_source_description = "Weebi 大部分为开源。请在 GitHub 上查看我们的组织和服务器代码。"
+
+apps_title = "手机与电脑应用"
+apps_description = "优先离线使用。请下载适合您设备的版本。"
+web_access_title = "网页控制台"
+web_access_description = "在线管理您的业务"
+
+login = "登录"
+signup = "注册"
+web_console = "网页控制台"
+web_console_description = "注册或登录，在线管理您的业务"
+
+# atouts
+atous_title = "简单而有效的应用"
+atous_description = "Weebi 为现代经营者提供所需的全部工具：库存跟踪、客户余额管理、开票，以及更多功能。"
+
+atouts_1_subtitle = "更好的销售"
+atouts_1_description = "应用让收款和收据跟踪更方便"
+atouts_2_subtitle = "成千上万的商品"
+atouts_2_description = "商品目录可以收录一万多种商品而不变慢"
+atouts_3_subtitle = "留住客户"
+atouts_3_description = "一次点击即可为客户赊账"
+
+# utilisations
+utilisations_exemple_1 = "Sell Sellal 小组的 Binta"
+utilisations_exemple_2 = "Sell Sellal 小组的另一位成员"
+utilisations_exemple_3 = "在现场的 Sabrina"
+
+utilisations_2_subtitle = "在店里"
+utilisations_2_description = "面包店、化妆品店和洗衣店等本地商户也在使用 Weebi……"
+
+utilisations_text_image_1 = "在达喀尔 Bourguiba 的 Chez Matisse 面包店配置 Weebi 套件"
+utilisations_text_image_2 = "在达喀尔 Fenetre Mermoz 的 Dian 与 Thierno 店内首次试用"
+utilisations_text_image_3 = "在阿比让一家店铺首次使用 Weebi"
+
+# apercu
+apercu_title = "预览"
+apercu_description = "无论在手机还是电脑上，应用都会适应您的需要"
+
+# fonctionnalites
+fonctionnalites_section_title = "功能"
+fonctionnalites_section_description = "了解让 Weebi 适合您业务的各项功能"
+
+fonctionnalites_title = "设计简单"
+fonctionnalites_description = "无需复杂配置"
+
+fonctionnalites_maj_title = "持续更新"
+fonctionnalites_maj_description = "Weebi 不断加入新功能。您有需要？告诉我们，我们会做出来。"
+
+fonctionnalites_rg_title = "图表报告"
+fonctionnalites_rg_description = "应用提供大量图表和指标，便于跟踪经营情况"
+
+fonctionnalites_cp_wtsp_title = "兼容 WhatsApp"
+fonctionnalites_cp_wtsp_description = "直接接入 WhatsApp，方便您在客户常用的渠道上分享报价和发票"
+
+fonctionnalites_offline_title = "离线使用"
+fonctionnalites_offline_description = "在任何设备上都能顺畅地离线工作"
+
+fonctionnalites_thermal_title = "打印小票"
+fonctionnalites_thermal_description = "在热敏打印机上打印收据"
+
+# telechargement / pricing
+
+telechargement_title = "价格"
+telechargement_description = "一份 Premium 许可证助您成长，OHADA 会计则可按需购买"
+
+pricing_table_feature = "方案"
+pricing_table_solo_conf = "保密"
+pricing_table_solo_cloud = "Solo"
+pricing_table_entreprise = "企业"
+pricing_table_premium = "Premium"
+
+pricing_scroll_hint = "滑动或使用箭头比较各个方案"
+pricing_scroll_prev = "向左滚动价格表"
+pricing_scroll_next = "向右滚动价格表"
+pricing_table_aria = "价格方案比较"
+pricing_premium_badge = "全套"
+pricing_premium_all_included = "全部包含"
+pricing_feature_all = "全部功能"
+pricing_feature_all_hint = "远程跟踪、多店铺与高级选项"
+pricing_solo_all_features = "基础（离线）"
+pricing_entreprise_all_features = "云端"
+pricing_feature_offline = "100% 离线使用"
+pricing_solo_cloud_backup_label = "可选"
+pricing_included = "已包含"
+pricing_not_included = "不包含"
+pricing_not_applicable = "—"
+
+pricing_solo_offline_feature = "可 100% 离线使用（保密）"
+pricing_solo_cloud_backup_optional = "可选云备份"
+pricing_sync_label = "云端数据同步"
+pricing_license_note = "远程跟踪和多店铺管理需要 Premium 许可证。"
+pricing_buy_license_cta = "购买 Premium"
+pricing_payment_terms = "一次性付款，无订阅"
+pricing_price_license_suffix = " / 用户"
+
+pricing_addon_aria = "按需选项"
+pricing_addon_eyebrow = "按需购买 — 人人可用"
+pricing_addon_title = "SYSCOHADA 财务报表"
+pricing_addon_subtitle = "最小现金系统 — 每个会计年度一次性购买（Solo 或 Premium）"
+pricing_syscohada_price_value = "1,900"
+pricing_syscohada_price_currency = "FCFA"
+pricing_syscohada_payment_terms = "每个会计年度"
+
+pricing_feature_assistance = "支持"
+pricing_solo_assistance = "社区 + 邮件"
+pricing_entreprise_assistance = "专线"
+pricing_premium_assistance = "优先处理"
+pricing_feature_dashboard = "仪表板与图表"
+pricing_feature_advanced_dashboard = "高级仪表板（机器学习与人工智能）"
+pricing_feature_accounting_export = "会计导出"
+
+pricing_feature_price = "价格"
+pricing_solo_conf_price = "免费"
+pricing_solo_cloud_price = "免费"
+pricing_entreprise_price_value = "14"
+pricing_entreprise_price_currency = "€"
+pricing_premium_price_value = "14"
+pricing_premium_price_currency = "€"
+pricing_license_unavailable = "暂不可用"
+pricing_license_unavailable_reason = "在您所在的国家，软件许可证被归类为应税服务。我们正在努力开放这些方案。"
+
+pricing_feature_users = "用户"
+utilisateur_singular = "用户"
+utilisateur_plural = "用户"
+pricing_solo_conf_users = "1"
+pricing_solo_cloud_users = "1"
+pricing_entreprise_users = "不限"
+pricing_premium_users = "不限"
+
+pricing_feature_backup = "数据备份"
+pricing_solo_conf_backup = "❌"
+pricing_solo_cloud_backup = "✅"
+pricing_entreprise_backup = "✅"
+pricing_premium_backup = "✅"
+
+
+pricing_feature_remote = "远程跟踪"
+pricing_solo_conf_remote = "❌"
+pricing_solo_cloud_remote = "❌"
+pricing_entreprise_remote = "✅"
+pricing_premium_remote = "✅"
+
+pricing_feature_multi = "多店铺管理"
+pricing_solo_conf_multi = "❌"
+pricing_solo_cloud_multi = "❌"
+pricing_entreprise_multi = "✅"
+pricing_premium_multi = "✅"
+
+# demo
+
+demo_title = "演示视频"
+demo_wolof_create_article = "创建商品（沃洛夫语）"
+demo_wolof_cash_sale = "完成一笔销售（沃洛夫语）"
+demo_tuto_1_title = "商品管理 — 创建与导入"
+demo_tuto_2_title = "商品规格管理 — 大米按袋或零售"
+demo_tuto_3_title = "库存与采购管理"
+demo_tuto_4_title = "赊销"
+demo_see_a_video = "观看视频"
+
+# reportages
+
+reportages_title = "电视报道"
+
+# pressesetradio
+
+pressesetradio_title = "报刊与广播"
+pressesetradio_read_article = "阅读文章"
+
+# temoignages
+
+temoignages_title = "客户这样说"
+temoignages_1_description = "Nyara 是一家拥有 3,000 种商品的化妆品店。Weebi 团队协助我们完成了目录配置，并搭建了专用仪表板。"
+temoignages_2_description = "我们需要一套收银工具，以便迅速开展远程餐饮业务。团队很快上手 Weebi，从而能专注于本业。"
+temoignages_3_description = "借助一次点击即可设置的客户赊账，Weebi 帮助我们提高了销售额。"
+
+# foireauquestions
+
+foireauquestions_title = "常见问题"
+foireauquestions_description = "以下是我们最常被问到的问题。"
+
+foireauquestions_1_title = "我可以免费使用 Weebi 多久？"
+foireauquestions_1_description = "一直可以。只有在您希望同步数据时才需要付费。"
+
+foireauquestions_2_title = "可以在多个销售点使用吗？"
+foireauquestions_2_description = "可以，但这需要同步数据，因此需要付费方案。"
+
+foireauquestions_3_title = "哪些配件可以兼容？"
+foireauquestions_3_description = "Weebi 手机应用可以连接各类蓝牙热敏打印机，也可以通过蓝牙连接电子秤，加快称重。在手机上，摄像头可用作条码读取器；在电脑上，也可以接入已有的扫描枪。"
+
+foireauquestions_4_title = "如何配置商品目录？"
+foireauquestions_4_description = "创建、更新和删除商品都直接在应用中完成。可以从 Excel 文件导入商品目录，文件模板和教程都在应用里。也可以一次点击载入旧的 Weebi 商品目录。"
+
+foireauquestions_5_title = "Weebi 可以跟踪库存水平吗？"
+foireauquestions_5_description = "可以。Weebi 可以跟踪库存，并提供入库和出库等管理工具。"
+
+# FAQ page (content from mobile app)
+articles = "商品"
+stock = "库存"
+ventes = "销售"
+ticketsUpper = "票据"
+contactsUpper = "联系人"
+lesAccessoires = "配件"
+synchronisation = "同步"
+menu = "菜单"
+importerDesDonnees = "导入数据"
+exporterDesDonnees = "导出数据"
+
+faq_page_sommaire = "目录"
+faq_page_intro_title = "介绍"
+faq_page_intro_content = """先介绍主要功能：
+
+- **商品**用于建立已售和已购商品的目录，并跟踪库存。
+- **联系人**用于建立客户和供应商。可以登记一笔预存并跟踪余额。
+- 销售和采购在同名功能中录入。
+- 一笔销售一经确认，应用就会生成票据，包含全部明细：总金额、找零和客户姓名。
+- 所有单据都在**票据**中，包括：销售、采购、库存变动（入库、出库和盘点）以及账户付款。"""
+
+faq_page_articles_catalogue = """在**商品**中，您可以创建、编辑和删除商品。
+
+要用 excel/csv/json 文件导入多个商品，请前往：**菜单** → **导入数据**。"""
+faq_page_articles_creer = """演示视频：
+
+- [创建商品（法语视频）](https://youtu.be/3qmF9trudBI)
+- [创建商品规格（法语视频）](https://youtu.be/PJwbEkuRowU)
+- [创建商品（沃洛夫语视频）](https://youtu.be/Ng8LgFdHAY)"""
+faq_page_articles_panier = """商品组合可以把多个商品归成一项。
+
+例如：一份很甜的咖啡组合，包含一份咖啡和 3 包 25 克的糖。
+
+可以对组合的总价打折。"""
+
+faq_page_stock_suivre = """以可乐果为例。假设店里有 300 颗。
+
+为了更好卖，可以提供不同的零售价：单颗、6 颗一包、100 颗一包。
+
+要在应用中核对库存：创建一个可乐果商品，再在其中创建子商品。销售时选择正确的包装（单颗、x6、x100）。
+
+应用会自动计算剩余总库存。"""
+faq_page_stock_entree = """演示视频："""
+faq_page_stock_config = """要设置初始库存或修正库存水平，请进入**盘点**、**入库**或**出库**。
+
+一笔采购会记录一笔支出和一次入库。一笔销售会记录一笔收入和一次出库。"""
+faq_page_stock_inventaire = """**库存**仪表板按日、按月以及在指定期间显示变动。
+
+可以按时间段筛选这些统计（例如中午 12 点到下午 6 点）。"""
+
+faq_page_ventes_faire = """演示视频（沃洛夫语）："""
+faq_page_ventes_ajouter = """要录入一笔销售，请至少向购物车添加一件商品。
+
+- 短按增加 1 个单位。
+- 长按增加较大数量（例如 100）或带小数的数量（例如 1.5）。
+- 然后按右下角的箭头进入下一屏。"""
+faq_page_ventes_panier = """购物车界面可以修改已加入商品的数量。
+
+- 横向滑动商品即可将其移出购物车
+- 长按可修改数量
+- 按移除按钮可清空整个购物车"""
+faq_page_ventes_client = """选择客户后，可以让其赊账，并保留其购买记录。
+
+长按可查看所选客户的详细信息。
+
+如果没有选择联系人，这笔销售会记在散客名下。"""
+faq_page_ventes_paiement = """**现金**：选择“现金”付款方式并确认。输入实收金额，应用会计算应找零的金额。
+
+**电子支付**：交易在 Weebi 之外完成，但会与现金收入分开记录。
+
+**赊账**：默认不限制赊销。可以为每位客户设置最高透支额。"""
+
+faq_page_tickets_effacer = """如果出错，可以停用一张票据，而不必删除它。"""
+
+faq_page_contacts_video = """演示视频（创建联系人）："""
+faq_page_contacts_config = """您可以在**联系人**中创建、编辑和删除联系人。
+
+要用 excel/csv/json 文件导入多个联系人，请前往：**菜单** → **导入数据**。"""
+faq_page_contacts_soldes = """如果客户余额不足，该客户不能赊账购买。
+
+要增加客户余额，请从联系人资料中登记一笔付款。已记录的赊销会减少其余额。
+
+为了限制欠款，您可以为每位客户设置允许的最高透支额。
+
+**余额** = 存入金额 - 赊销 + 允许的透支额"""
+
+faq_page_imprimante = """Weebi 可以在 iOS 和 Android 上连接蓝牙热敏打印机。
+
+热敏打印机不支持重音符号和特殊字符。为目录中的商品命名时请避免使用。"""
+faq_page_barcode = """在手机上，摄像头会像扫描枪一样自动识别条码。"""
+
+faq_page_synchro_sauvegarde = """Weebi 可以离线工作，并即将支持在线备份数据。
+
+在此之前，建议您定期从这里备份：**菜单** → **导出数据**。"""
+faq_page_synchro_multipdv = """同步方案可用之后，您就可以使用多个销售点。"""
+
+faq_page_console_title = "网页控制台与许可证付款"
+faq_page_console_content = """Weebi **网页控制台**可用于管理您的企业并支付许可证费用。
+
+请登录 [webapp.prd.weebi.com](https://cloud.weebi.com/) 创建账户、管理店铺和用户，并订阅云方案。"""
+
+# telechargement
+
+telechargement_title_2 = "立即下载"
+telechargement_description_2 = "免费，没有试用期。"
+
+# footer
+
+privacy_policy = "隐私政策"
+build_with_love = "用爱制作"
+
+# 404 page
+page_not_found_title = "找不到页面"
+page_not_found_description = "抱歉，您要找的页面不存在。它可能已被移动或删除。"
+go_to_home = "返回首页"
+popular_pages = "常用页面"
+user_guide_available_in = "使用指南仅提供以下语言"
+
+# newsletter
+newsletter_title = "获取最新消息"
+newsletter_description = "订阅新闻通讯，接收 Weebi 的最新消息和更新。"
+newsletter_email_placeholder = "您的电子邮箱"
+newsletter_subscribe_button = "订阅"
+newsletter_success = "谢谢！您已订阅我们的新闻通讯。"
+newsletter_error_email_required = "请输入您的电子邮箱。"
+newsletter_error_email_invalid = "请输入有效的电子邮箱。"
+newsletter_error_already_subscribed = "这个电子邮箱已经订阅了新闻通讯。"
+newsletter_error_generic = "发生错误，请稍后再试。"
+newsletter_error_network = "连接错误。请检查网络后重试。"

@@ -33,7 +33,7 @@ LANGUAGES_TO_TRANSLATE = [
     'fa', 'fi', 'gl', 'ha', 'he', 'hi', 'hr', 'ht', 'hu', 'hy', 'id', 'is', 'it',
     'ja', 'ka', 'kk', 'km', 'ko', 'ku', 'ky', 'lt', 'lv', 'mk', 'ml', 'ms', 'my',
     'ne', 'nl', 'no', 'pl', 'ps', 'pt', 'ro', 'ru', 'sd', 'sk', 'sl', 'so', 'sq', 'sr',
-    'sv', 'ta', 'th', 'tr', 'ug', 'vi'
+    'sv', 'ta', 'th', 'tr', 'ug', 'vi', 'zh'
 ]
 
 # Language code mapping for googletrans (some codes need adjustment)
