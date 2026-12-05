@@ -1,67 +1,68 @@
 ---
 title: "Chính sách bảo mật"
-Description: "Chính sách bảo mật de Weebi"
+Description: "Chính sách bảo mật của Weebi"
 layout: "privacy"
 date: 2024-04-01T08:30:00-07:00
 ---
 
-Dữ liệu cá nhân do weebi.com thu thập sẽ chỉ được sử dụng theo mục đích mà bạn đã đặt ra và tuân thủ Đạo luật bảo vệ dữ liệu của Senegal.Chính sách bảo mật này quy định cách chúng tôi thu thập và xử lý thông tin cá nhân.
+Dữ liệu cá nhân do weebi.com thu thập chỉ được dùng đúng mục đích bạn đã cung cấp, và việc xử lý tuân thủ Luật bảo vệ dữ liệu của Senegal. Chính sách này nêu cách chúng tôi thu thập và xử lý thông tin cá nhân.
 
 ## Chúng tôi thu thập những thông tin nhạy cảm nào?
 
-Không có theo mặc định.
-Weebi chỉ thu thập dữ liệu nếu bạn đăng ký.Sau đó, bản sao lưu đám mây tự động sẽ lưu trữ các thông tin như:
+Không thu thập theo mặc định.
+Weebi chỉ thu thập dữ liệu khi bạn đăng ký. Khi đó, bản sao lưu đám mây tự động sẽ lưu các thông tin như:
 
 
-### người dùng
+### Người dùng
 - tên
 - họ
-- e-mail
-- mật khẩu được mã hóa
+- email
+- mật khẩu đã mã hóa
 
-### Cửa hàng nhỏ
+### Cửa hàng
 - tên
-- e-mail
+- email
 - điện thoại
-- Địa chỉ
+- địa chỉ
 - quốc gia
 
-### Bài viết (Sản phẩm)
-- sự chỉ định
-- giá
-- trị giá
-- những bức ảnh
-- Thể loại
+### Mặt hàng (sản phẩm)
+- tên gọi
+- giá bán
+- giá vốn
+- ảnh
+- danh mục
 
 ### Danh bạ
 - tên
 - họ
-- e-mail
+- email
 - điện thoại
 - quốc gia
 
-### Vé
+### Phiếu
 - Ngày
-- Id cửa hàng
+- Mã cửa hàng
 - Mặt hàng
 - Liên hệ
 
-## Chúng tôi bảo vệ thông tin bằng cách nào?
+## Chúng tôi bảo vệ thông tin như thế nào?
 
-Thông tin này sẽ được chứa đằng sau các mạng được bảo mật và chỉ có thể truy cập được bởi một số người có quyền truy cập đặc biệt vào các hệ thống đó và được yêu cầu giữ bí mật thông tin.
+Thông tin này được lưu sau các mạng được bảo vệ và chỉ một số ít người có quyền truy cập đặc biệt vào các hệ thống đó mới xem được. Những người này có nghĩa vụ giữ bí mật thông tin.
 
-## Chúng tôi có chia sẻ dữ liệu với bất kỳ bên thứ ba nào không?
+## Chúng tôi có chia sẻ dữ liệu với bên thứ ba không?
 
-Chúng tôi không bán, trao đổi hoặc chuyển giao cho bên ngoài thông tin nhận dạng cá nhân của bạn.Ngoài ra, chúng tôi không bao gồm hoặc cung cấp các sản phẩm hoặc dịch vụ của bên thứ ba trên trang web và blog của chúng tôi.
+Chúng tôi không bán, trao đổi hoặc chuyển thông tin định danh cá nhân của bạn cho bên ngoài. Chúng tôi cũng không đưa sản phẩm hoặc dịch vụ của bên thứ ba lên trang web và blog.
 
-## Sử dụng dữ liệu
-Chúng tôi có thể sử dụng một số thông tin nhất định từ hoạt động kinh doanh của bạn để tính điểm uy tín tín dụng bí mật và ẩn danh.
-Ví dụ: doanh thu của bạn và vị trí gần đúng (khu vực lân cận) để đặt doanh nghiệp của bạn vào bối cảnh kinh tế của nó.
-Điểm này là một tiêu chí thiết yếu đối với các tổ chức tài chính và có thể đẩy nhanh quá trình nhận được ưu đãi tín dụng phù hợp với doanh nghiệp của bạn.
-Nếu một tổ chức tài chính muốn đưa ra lời đề nghị cho bạn, chúng tôi sẽ yêu cầu sự đồng ý của bạn trước khi chia sẻ bất kỳ thông tin bổ sung nào
+## Cách dùng dữ liệu
+Chúng tôi có thể dùng một số thông tin từ hoạt động kinh doanh của bạn để tính một điểm tín nhiệm được giữ bí mật và ẩn danh.
+Ví dụ: doanh thu và một vị trí gần đúng (khu phố) để đặt doanh nghiệp vào bối cảnh kinh tế của nó.
+Điểm này là tiêu chí quan trọng với các tổ chức tài chính và có thể rút ngắn quy trình nhận một đề nghị tín dụng phù hợp với hoạt động của bạn.
+Nếu một tổ chức tài chính muốn gửi đề nghị cho bạn, chúng tôi sẽ xin sự đồng ý trước khi chia sẻ thêm bất kỳ thông tin nào.
 
 ## Liên hệ
-Nếu có bất kỳ câu hỏi nào liên quan đến chính sách quyền riêng tư này, vui lòng liên hệ với chúng tôi tại: hello[at]weebi.com
+Nếu có câu hỏi về chính sách bảo mật này, hãy liên hệ: hello[at]weebi.com
+
 ---
 
 **Cập nhật lần cuối:** 24 tháng 11 năm 2025

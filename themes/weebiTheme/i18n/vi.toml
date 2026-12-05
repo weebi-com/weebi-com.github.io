@@ -2,65 +2,355 @@
 # Translation verified and consistent
 
 # header
-videos = "Video"
+
+videos = "Video minh họa"
 price = "Giá"
 our_customers = "Khách hàng của chúng tôi"
+faq = "Hướng dẫn"
 contact = "Liên hệ"
+language = "Ngôn ngữ"
+contact_email = "Gửi email"
+contact_whatsapp = "WhatsApp"
+contact_view_all = "Xem mọi thông tin liên hệ"
+contact_representatives_title = "Đại diện độc quyền"
+rep_country_mali = "Mali"
+rep_country_guinea = "Guinée"
 blog = "Blog"
-changelog = "Changelog"
-changelog_toc = "Contents"
-changelog_toc_label = "Year contents"
+changelog = "Nhật ký ứng dụng"
+changelog_see_all = "Xem toàn bộ lịch sử"
+changelog_toc = "Mục lục"
+changelog_toc_label = "Mục lục theo năm"
 download = "Tải xuống"
+
 # home
-site_title = "Ứng dụng đăng ký tiền mặt của bạn"
-site_description = "Weebi là một ứng dụng máy tính tiền được thiết kế ở Dakar để theo dõi doanh số bán hàng, hàng tồn kho và tài khoản khách hàng."
+
+site_title = "Bán hàng, tồn kho và công nợ khách hàng tại Dakar"
+site_description = "Weebi là ứng dụng máy tính tiền được thiết kế tại Dakar để theo dõi doanh số, tồn kho và công nợ khách hàng."
+
+open_source = "Mã nguồn mở"
+open_source_description = "Weebi chủ yếu là mã nguồn mở. Xem tổ chức và mã máy chủ của chúng tôi trên GitHub."
+
+apps_title = "Ứng dụng di động và máy tính"
+apps_description = "Ưu tiên hoạt động ngoại tuyến. Tải về cho thiết bị của bạn."
+web_access_title = "Bảng điều khiển web"
+web_access_description = "Quản lý hoạt động kinh doanh trực tuyến"
+
+login = "Đăng nhập"
+signup = "Đăng ký"
 web_console = "Bảng điều khiển web"
-web_console_description = "Sign up or log in to manage your business online"
+web_console_description = "Đăng ký hoặc đăng nhập để quản lý hoạt động kinh doanh trực tuyến"
+
 # atouts
-atous_title = "Một ứng dụng đơn giản và hiệu quả"
-atous_description = "Ứng dụng Weebi cung cấp tất cả các công cụ cần thiết cho người quản lý hiện đại: theo dõi hàng tồn kho, quản lý số dư khách hàng, lập hóa đơn và hơn thế nữa!"
+atous_title = "Ứng dụng đơn giản và hiệu quả"
+atous_description = "Ứng dụng Weebi cung cấp mọi công cụ cần thiết cho người quản lý hiện đại: theo dõi tồn kho, quản lý số dư khách hàng, lập hóa đơn và hơn thế nữa!"
+
+atouts_1_subtitle = "Doanh số tốt hơn"
+atouts_1_description = "Ứng dụng giúp theo dõi thanh toán và phiếu thu dễ dàng hơn"
+atouts_2_subtitle = "Hàng nghìn mặt hàng"
+atouts_2_description = "Danh mục sản phẩm có thể chứa hơn mười nghìn mặt hàng mà không bị chậm"
+atouts_3_subtitle = "Giữ chân khách hàng"
+atouts_3_description = "Cho khách mua nợ chỉ với một lần chạm"
+
 # utilisations
+utilisations_exemple_1 = "Binta thuộc nhóm Sell Sellal"
+utilisations_exemple_2 = "Một thành viên khác của nhóm Sell Sellal"
+utilisations_exemple_3 = "Sabrina tại hiện trường"
+
+utilisations_2_subtitle = "Tại cửa hàng"
+utilisations_2_description = "Weebi cũng được các cửa hàng địa phương sử dụng, như tiệm bánh, mỹ phẩm và tiệm giặt..."
+
+utilisations_text_image_1 = "Cấu hình bộ Weebi tại tiệm bánh 'Chez Matisse' ở Dakar - Bourguiba"
+utilisations_text_image_2 = "Lần thử đầu tiên tại cửa hàng của Dian & Thierno ở Fenetre Mermoz, Dakar"
+utilisations_text_image_3 = "Lần đầu dùng Weebi tại một cửa hàng ở Abidjan"
+
 # apercu
 apercu_title = "Xem trước"
-apercu_description = "Trên thiết bị di động hoặc trên pc/mac, ứng dụng sẽ điều chỉnh theo nhu cầu của bạn"
+apercu_description = "Trên điện thoại hoặc máy tính, ứng dụng thích ứng với nhu cầu của bạn"
+
 # fonctionnalites
 fonctionnalites_section_title = "Tính năng"
-fonctionnalites_section_description = "Khám phá các tính năng khiến Weebi trở thành công cụ lý tưởng cho doanh nghiệp của bạn"
+fonctionnalites_section_description = "Khám phá những tính năng khiến Weebi trở thành công cụ phù hợp cho hoạt động của bạn"
+
 fonctionnalites_title = "Thiết kế đơn giản"
-fonctionnalites_description = "Không có cấu hình để điều chỉnh"
+fonctionnalites_description = "Không cần cấu hình phức tạp"
+
 fonctionnalites_maj_title = "CẬP NHẬT THƯỜNG XUYÊN"
-fonctionnalites_maj_description = "Ứng dụng Weebi không ngừng được bổ sung thêm các tính năng mới.Bạn có nhu cầu không?Hãy hỏi chúng tôi, nó sẽ được giao!"
-fonctionnalites_rg_title = "Báo cáo đồ họa"
-fonctionnalites_rg_description = "Ứng dụng này cung cấp một bộ sưu tập lớn các biểu đồ và số liệu để theo dõi hiệu quả kinh doanh của bạn"
+fonctionnalites_maj_description = "Ứng dụng Weebi liên tục được bổ sung tính năng mới. Bạn có nhu cầu? Hãy nói với chúng tôi, tính năng đó sẽ được giao!"
+
+fonctionnalites_rg_title = "Báo cáo bằng biểu đồ"
+fonctionnalites_rg_description = "Ứng dụng cung cấp nhiều biểu đồ và chỉ số để theo dõi hiệu quả kinh doanh"
+
 fonctionnalites_cp_wtsp_title = "TƯƠNG THÍCH WHATSAPP"
-fonctionnalites_cp_wtsp_description = "Được tích hợp trực tiếp với WhatsApp, ứng dụng Weebi giúp bạn dễ dàng chia sẻ báo giá/hóa đơn trên kênh ưa thích của khách hàng"
-# telechargement
-telechargement_title = "Tải xuống miễn phí không có thời gian dùng thử"
-telechargement_description = "Ứng dụng Weebi miễn phí và hoạt động ngoại tuyến.Chúng tôi sẽ sớm cung cấp ưu đãi đăng ký để đồng bộ hóa dữ liệu.Cho phép bạn theo dõi từ xa hoạt động của cửa hàng và/hoặc quản lý nhiều điểm bán hàng."
+fonctionnalites_cp_wtsp_description = "Tích hợp trực tiếp với WhatsApp, Weebi giúp bạn dễ dàng chia sẻ báo giá và hóa đơn trên kênh khách hàng hay dùng"
+
+fonctionnalites_offline_title = "HOẠT ĐỘNG NGOẠI TUYẾN"
+fonctionnalites_offline_description = "Làm việc ngoại tuyến mượt mà trên mọi thiết bị"
+
+fonctionnalites_thermal_title = "In hóa đơn"
+fonctionnalites_thermal_description = "In phiếu thu trên máy in nhiệt"
+
+# telechargement / pricing
+
+telechargement_title = "Bảng giá"
+telechargement_description = "Một giấy phép Premium để phát triển — và kế toán OHADA theo yêu cầu"
+
+pricing_table_feature = "Gói"
+pricing_table_solo_conf = "Riêng tư"
+pricing_table_solo_cloud = "Solo"
+pricing_table_entreprise = "Doanh nghiệp"
+pricing_table_premium = "Premium"
+
+pricing_scroll_hint = "Vuốt hoặc dùng mũi tên để so sánh các gói"
+pricing_scroll_prev = "Cuộn bảng giá sang trái"
+pricing_scroll_next = "Cuộn bảng giá sang phải"
+pricing_table_aria = "So sánh các gói giá"
+pricing_premium_badge = "Đầy đủ"
+pricing_premium_all_included = "Bao gồm tất cả"
+pricing_feature_all = "Đầy đủ tính năng"
+pricing_feature_all_hint = "Theo dõi từ xa, nhiều cửa hàng và tùy chọn nâng cao"
+pricing_solo_all_features = "Cơ bản (ngoại tuyến)"
+pricing_entreprise_all_features = "Đám mây"
+pricing_feature_offline = "Dùng 100% ngoại tuyến"
+pricing_solo_cloud_backup_label = "Tùy chọn"
+pricing_included = "Đã bao gồm"
+pricing_not_included = "Không bao gồm"
+pricing_not_applicable = "—"
+
+pricing_solo_offline_feature = "Dùng 100% ngoại tuyến (riêng tư)"
+pricing_solo_cloud_backup_optional = "Sao lưu đám mây tùy chọn"
+pricing_sync_label = "Đồng bộ dữ liệu đám mây"
+pricing_license_note = "Theo dõi từ xa và quản lý nhiều cửa hàng cần giấy phép Premium."
+pricing_buy_license_cta = "Mua Premium"
+pricing_payment_terms = "Thanh toán một lần, không thuê bao"
+pricing_price_license_suffix = " / người dùng"
+
+pricing_addon_aria = "Tùy chọn theo nhu cầu"
+pricing_addon_eyebrow = "Theo yêu cầu — dành cho mọi người"
+pricing_addon_title = "Báo cáo tài chính SYSCOHADA"
+pricing_addon_subtitle = "Hệ thống tiền mặt tối thiểu — mua một lần cho mỗi năm tài chính (Solo hoặc Premium)"
+pricing_syscohada_price_value = "1,900"
+pricing_syscohada_price_currency = "FCFA"
+pricing_syscohada_payment_terms = "mỗi năm tài chính"
+
+pricing_feature_assistance = "Hỗ trợ"
+pricing_solo_assistance = "Cộng đồng + email"
+pricing_entreprise_assistance = "Đường dây trực tiếp"
+pricing_premium_assistance = "Xử lý ưu tiên"
+pricing_feature_dashboard = "Bảng điều khiển và biểu đồ"
+pricing_feature_advanced_dashboard = "Bảng điều khiển nâng cao (ML và AI)"
+pricing_feature_accounting_export = "Xuất dữ liệu kế toán"
+
+pricing_feature_price = "Giá"
+pricing_solo_conf_price = "Miễn phí"
+pricing_solo_cloud_price = "Miễn phí"
+pricing_entreprise_price_value = "14"
+pricing_entreprise_price_currency = "€"
+pricing_premium_price_value = "14"
+pricing_premium_price_currency = "€"
+pricing_license_unavailable = "Chưa khả dụng"
+pricing_license_unavailable_reason = "Giấy phép phần mềm được xếp vào dịch vụ chịu thuế tại quốc gia của bạn. Chúng tôi đang nỗ lực để các gói này khả dụng."
+
+pricing_feature_users = "Người dùng"
+utilisateur_singular = "người dùng"
+utilisateur_plural = "Người dùng"
+pricing_solo_conf_users = "1"
+pricing_solo_cloud_users = "1"
+pricing_entreprise_users = "Không giới hạn"
+pricing_premium_users = "Không giới hạn"
+
+pricing_feature_backup = "Sao lưu dữ liệu"
+pricing_solo_conf_backup = "❌"
+pricing_solo_cloud_backup = "✅"
+pricing_entreprise_backup = "✅"
+pricing_premium_backup = "✅"
+
+
+pricing_feature_remote = "Theo dõi từ xa"
+pricing_solo_conf_remote = "❌"
+pricing_solo_cloud_remote = "❌"
+pricing_entreprise_remote = "✅"
+pricing_premium_remote = "✅"
+
+pricing_feature_multi = "Quản lý nhiều cửa hàng"
+pricing_solo_conf_multi = "❌"
+pricing_solo_cloud_multi = "❌"
+pricing_entreprise_multi = "✅"
+pricing_premium_multi = "✅"
+
 # demo
-demo_title = "Demo và hướng dẫn"
-demo_wolof_create_article = "Create an article (Wolof)"
-demo_wolof_cash_sale = "Make a sale (Wolof)"
-demo_tuto_1_title = "Article management - creation and import"
-demo_tuto_2_title = "Article size management - rice by bag or retail"
-demo_tuto_3_title = "Stock and purchasing management"
-demo_tuto_4_title = "Credit sales"
+
+demo_title = "Video minh họa"
+demo_wolof_create_article = "Tạo mặt hàng (tiếng Wolof)"
+demo_wolof_cash_sale = "Thực hiện một giao dịch bán (tiếng Wolof)"
+demo_tuto_1_title = "Quản lý mặt hàng — tạo và nhập"
+demo_tuto_2_title = "Quản lý quy cách mặt hàng — gạo theo bao hoặc bán lẻ"
+demo_tuto_3_title = "Quản lý tồn kho và mua hàng"
+demo_tuto_4_title = "Bán chịu"
 demo_see_a_video = "Xem video"
+
 # reportages
-reportages_title = "Báo cáo truyền hình"
+
+reportages_title = "Phóng sự truyền hình"
+
 # pressesetradio
-pressesetradio_title = "Báo chí và Đài phát thanh"
+
+pressesetradio_title = "Báo chí và đài phát thanh"
 pressesetradio_read_article = "Đọc bài viết"
+
 # temoignages
-temoignages_title = "KHÁCH HÀNG CỦA CHÚNG TÔI NÓI"
+
+temoignages_title = "KHÁCH HÀNG CỦA CHÚNG TÔI NÓI GÌ"
+temoignages_1_description = "Nyara là cửa hàng mỹ phẩm với 3.000 mặt hàng. Đội ngũ Weebi đã đồng hành cùng chúng tôi cấu hình danh mục và thiết lập bảng điều khiển riêng."
+temoignages_2_description = "Chúng tôi cần một công cụ thu ngân để nhanh chóng bắt đầu hoạt động suất ăn từ xa. Đội ngũ làm quen với Weebi rất nhanh, nhờ đó chúng tôi tập trung vào công việc chính."
+temoignages_3_description = "Weebi giúp chúng tôi tăng doanh số nhờ cho khách mua nợ chỉ với một lần chạm."
+
 # foireauquestions
+
 foireauquestions_title = "Câu hỏi thường gặp"
-foireauquestions_description = "Dưới đây là câu trả lời cho những câu hỏi chúng tôi thường gặp nhất."
+foireauquestions_description = "Dưới đây là câu trả lời cho những câu hỏi chúng tôi gặp nhiều nhất."
+
+foireauquestions_1_title = "TÔI CÓ THỂ DÙNG WEEBI MIỄN PHÍ TRONG BAO LÂU?"
+foireauquestions_1_description = "Mãi mãi. Bạn chỉ cần trả phí nếu muốn đồng bộ dữ liệu."
+
+foireauquestions_2_title = "TÔI CÓ THỂ DÙNG Ở NHIỀU ĐIỂM BÁN KHÔNG?"
+foireauquestions_2_description = "Có, nhưng cần đồng bộ dữ liệu, và việc đó cần gói trả phí."
+
+foireauquestions_3_title = "PHỤ KIỆN NÀO TƯƠNG THÍCH?"
+foireauquestions_3_description = "Ứng dụng Weebi trên điện thoại kết nối được với mọi loại máy in nhiệt Bluetooth. Ứng dụng cũng có thể nối với cân điện tử qua Bluetooth để cân hàng nhanh hơn. Trên điện thoại, camera dùng như máy đọc mã vạch, và trên PC/Mac có thể tích hợp với máy đọc sẵn có."
+
+foireauquestions_4_title = "LÀM SAO ĐỂ CẤU HÌNH DANH MỤC SẢN PHẨM?"
+foireauquestions_4_description = "Tạo, cập nhật và xóa sản phẩm được thực hiện ngay trong ứng dụng. Có thể nhập danh mục từ tệp Excel. Mẫu tệp và hướng dẫn có sẵn trong ứng dụng. Cũng có thể nạp danh mục Weebi cũ chỉ với một lần chạm."
+
+foireauquestions_5_title = "WEEBI CÓ THEO DÕI MỨC TỒN KHO KHÔNG?"
+foireauquestions_5_description = "Có. Weebi cho phép theo dõi tồn kho và cung cấp công cụ quản lý như nhập kho và xuất kho."
+
+# FAQ page (content from mobile app)
+articles = "Mặt hàng"
+stock = "Tồn kho"
+ventes = "Bán hàng"
+ticketsUpper = "Phiếu"
+contactsUpper = "Danh bạ"
+lesAccessoires = "Phụ kiện"
+synchronisation = "Đồng bộ"
+menu = "Menu"
+importerDesDonnees = "Nhập dữ liệu"
+exporterDesDonnees = "Xuất dữ liệu"
+
+faq_page_sommaire = "Mục lục"
+faq_page_intro_title = "Giới thiệu"
+faq_page_intro_content = """Bắt đầu bằng các hoạt động chính:
+
+- Hoạt động **Mặt hàng** dùng để thiết lập danh mục hàng bán và hàng mua, đồng thời theo dõi tồn kho.
+- Hoạt động **Danh bạ** dùng để thiết lập khách hàng và nhà cung cấp. Tại đây có thể ghi một khoản nộp và theo dõi số dư.
+- Bạn nhập bán hàng và mua hàng trong các hoạt động cùng tên.
+- Ngay khi một giao dịch bán được xác nhận, ứng dụng tạo phiếu với đầy đủ chi tiết: tổng tiền, tiền thối và tên khách hàng.
+- Mọi phiếu thu nằm trong hoạt động **Phiếu**, gồm: bán hàng, mua hàng, biến động kho (nhập, xuất và kiểm kê) và các khoản nộp vào tài khoản."""
+
+faq_page_articles_catalogue = """Từ hoạt động **Mặt hàng**, bạn có thể tạo, sửa và xóa mặt hàng.
+
+Để nhập nhiều mặt hàng từ tệp excel/csv/json, vào: **Menu** → **Nhập dữ liệu**."""
+faq_page_articles_creer = """Video minh họa:
+
+- [Tạo một mặt hàng (video tiếng Pháp)](https://youtu.be/3qmF9trudBI)
+- [Tạo quy cách mặt hàng (video tiếng Pháp)](https://youtu.be/PJwbEkuRowU)
+- [Tạo một mặt hàng (video tiếng Wolof)](https://youtu.be/Ng8LgFdHAY)"""
+faq_page_articles_panier = """Một rổ hàng cho phép gom nhiều mặt hàng thành một mục duy nhất.
+
+Ví dụ: một rổ cà phê rất ngọt gồm một suất cà phê và x3 gói đường x25g.
+
+Có thể áp dụng giảm giá trên tổng giá của rổ hàng."""
+
+faq_page_stock_suivre = """Lấy hạt cola làm ví dụ. Giả sử cửa hàng có 300 hạt cola.
+
+Để bán dễ hơn, hãy đưa các giá bán lẻ khác nhau: theo đơn vị, theo bộ 6, theo bộ 100.
+
+Để khớp tồn kho trong ứng dụng: tạo một mặt hàng hạt cola, rồi tạo các mặt hàng con trong mặt hàng đó. Khi bán, chọn đúng quy cách (đơn vị, x6, x100).
+
+Ứng dụng sẽ tự tính tổng tồn kho còn lại."""
+faq_page_stock_entree = """Video minh họa:"""
+faq_page_stock_config = """Để thiết lập tồn kho ban đầu hoặc sửa mức tồn, vào các màn **Kiểm kê**, **Nhập kho** hoặc **Xuất kho**.
+
+Một lần mua ghi một khoản chi và một lần nhập kho. Một lần bán ghi một khoản thu và một lần xuất kho."""
+faq_page_stock_inventaire = """Bảng điều khiển **Tồn kho** hiển thị biến động theo ngày, theo tháng và trong một khoảng thời gian cho trước.
+
+Có thể lọc các số liệu này theo khung giờ (ví dụ từ 12 giờ trưa đến 6 giờ tối)."""
+
+faq_page_ventes_faire = """Video minh họa (tiếng Wolof):"""
+faq_page_ventes_ajouter = """Để nhập một giao dịch bán, thêm ít nhất một mặt hàng vào giỏ.
+
+- Chạm nhanh thêm x1 đơn vị.
+- Chạm giữ thêm một số lượng lớn (ví dụ 100) hoặc số có phần thập phân (ví dụ 1,5).
+- Sau đó nhấn mũi tên ở góc dưới bên phải để sang màn hình tiếp theo."""
+faq_page_ventes_panier = """Màn giỏ hàng cho phép đổi số lượng các mặt hàng đã cho vào giỏ.
+
+- Vuốt ngang mặt hàng để lấy ra khỏi giỏ
+- Đổi số lượng bằng cách chạm giữ
+- Nhấn nút xóa để làm trống toàn bộ giỏ"""
+faq_page_ventes_client = """Chọn một khách hàng để đề nghị thanh toán chịu và lưu lại lịch sử mua hàng của họ.
+
+Để xem chi tiết khách đã chọn, hãy chạm giữ.
+
+Nếu không chọn liên hệ nào, giao dịch sẽ được ghi cho khách vãng lai."""
+faq_page_ventes_paiement = """**Tiền mặt**: Chọn phương thức thanh toán 'tiền mặt' rồi xác nhận. Nhập số tiền nhận được, ứng dụng tính tiền thối.
+
+**Điện tử**: Giao dịch diễn ra bên ngoài Weebi nhưng sẽ được tách khỏi các khoản thu tiền mặt.
+
+**Chịu**: Mặc định, bán chịu không giới hạn. Có thể đặt mức thấu chi tối đa cho từng khách."""
+
+faq_page_tickets_effacer = """Khi có sai sót, có thể vô hiệu hóa một phiếu thay vì xóa phiếu đó."""
+
+faq_page_contacts_video = """Video minh họa (tạo một liên hệ):"""
+faq_page_contacts_config = """Bạn có thể tạo, sửa và xóa liên hệ từ hoạt động **Danh bạ**.
+
+Để nhập nhiều liên hệ từ tệp excel/csv/json, vào: **Menu** → **Nhập dữ liệu**."""
+faq_page_contacts_soldes = """Nếu số dư khách hàng không đủ, khách không thể mua chịu.
+
+Để tăng số dư, ghi một khoản nộp từ hồ sơ liên hệ. Một giao dịch bán chịu đã ghi sẽ làm giảm số dư.
+
+Để hạn chế nợ, bạn có thể đặt mức thấu chi tối đa cho phép của từng khách.
+
+**Số dư** = các khoản nộp - bán chịu + thấu chi cho phép"""
+
+faq_page_imprimante = """Ứng dụng Weebi kết nối được với máy in nhiệt Bluetooth trên iOS và Android.
+
+Máy in nhiệt không hỗ trợ dấu và ký tự đặc biệt — hãy tránh dùng chúng khi đặt tên mặt hàng trong danh mục."""
+faq_page_barcode = """Trên điện thoại, camera hoạt động như máy quét và tự nhận mã vạch."""
+
+faq_page_synchro_sauvegarde = """Weebi hoạt động ngoại tuyến và sắp cho phép sao lưu dữ liệu trực tuyến.
+
+Trong lúc chờ, chúng tôi khuyên bạn sao lưu thường xuyên từ: **Menu** → **Xuất dữ liệu**."""
+faq_page_synchro_multipdv = """Khi giải pháp đồng bộ sẵn sàng, bạn sẽ dùng được nhiều điểm bán."""
+
+faq_page_console_title = "Bảng điều khiển web và thanh toán giấy phép"
+faq_page_console_content = """**Bảng điều khiển web** Weebi cho phép quản trị doanh nghiệp và thanh toán giấy phép.
+
+Đăng nhập tại [webapp.prd.weebi.com](https://cloud.weebi.com/) để tạo tài khoản, quản lý cửa hàng, người dùng và đăng ký các gói đám mây."""
+
+# telechargement
+
+telechargement_title_2 = "Tải xuống ngay"
+telechargement_description_2 = "Miễn phí, không có thời gian dùng thử."
+
 # footer
+
 privacy_policy = "Chính sách bảo mật"
 build_with_love = "Được làm bằng"
+
 # 404 page
 page_not_found_title = "Không tìm thấy trang"
-page_not_found_description = "Xin lỗi, trang bạn đang tìm kiếm không tồn tại.Nó có thể đã được di chuyển hoặc bị xóa."
-go_to_home = "Về Nhà"
+page_not_found_description = "Xin lỗi, trang bạn tìm không còn. Trang có thể đã được chuyển hoặc đã bị xóa."
+go_to_home = "Về trang chủ"
 popular_pages = "Trang phổ biến"
+user_guide_available_in = "Hướng dẫn sử dụng chỉ có bằng"
+
+# newsletter
+newsletter_title = "Cập nhật tin tức"
+newsletter_description = "Đăng ký bản tin để nhận tin mới và các bản cập nhật từ Weebi."
+newsletter_email_placeholder = "Địa chỉ email của bạn"
+newsletter_subscribe_button = "Đăng ký"
+newsletter_success = "Cảm ơn bạn! Bạn đã đăng ký bản tin của chúng tôi."
+newsletter_error_email_required = "Vui lòng nhập địa chỉ email."
+newsletter_error_email_invalid = "Vui lòng nhập một địa chỉ email hợp lệ."
+newsletter_error_already_subscribed = "Địa chỉ email này đã đăng ký bản tin."
+newsletter_error_generic = "Đã xảy ra lỗi. Vui lòng thử lại sau."
+newsletter_error_network = "Lỗi kết nối. Vui lòng kiểm tra internet và thử lại."
