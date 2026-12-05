@@ -2,94 +2,355 @@
 # Translation verified and consistent
 
 # header
-videos = "Відео"
+
+videos = "Демонстраційні відео"
 price = "Ціна"
 our_customers = "Наші клієнти"
-contact = "контакт"
+faq = "Посібник"
+contact = "Контакт"
+language = "Мова"
+contact_email = "Надіслати листа"
+contact_whatsapp = "WhatsApp"
+contact_view_all = "Усі контактні дані"
+contact_representatives_title = "Ексклюзивні представники"
+rep_country_mali = "Малі"
+rep_country_guinea = "Гвінея"
 blog = "Блог"
-changelog = "Changelog"
-changelog_toc = "Contents"
-changelog_toc_label = "Year contents"
+changelog = "Журнал змін застосунку"
+changelog_see_all = "Переглянути всю історію"
+changelog_toc = "Зміст"
+changelog_toc_label = "Зміст за роками"
 download = "Завантажити"
+
 # home
-site_title = "Ваша заявка на касовий апарат"
-site_description = "Weebi – це касовий додаток, розроблений у Дакарі для відстеження продажів, запасів і рахунків клієнтів."
-web_console = "Веб-консоль"
-web_console_description = "Sign up or log in to manage your business online"
+
+site_title = "Продажі, склад і рахунки клієнтів у Дакарі"
+site_description = "Weebi — це каса, створена в Дакарі, щоб стежити за продажами, складом і рахунками клієнтів."
+
+open_source = "Відкритий код"
+open_source_description = "Weebi переважно має відкритий код. Перегляньте нашу організацію та сервер на GitHub."
+
+apps_title = "Мобільні та комп'ютерні застосунки"
+apps_description = "Спочатку працює офлайн. Завантажте версію для свого пристрою."
+web_access_title = "Вебконсоль"
+web_access_description = "Керуйте бізнесом онлайн"
+
+login = "Увійти"
+signup = "Зареєструватися"
+web_console = "Вебконсоль"
+web_console_description = "Зареєструйтеся або увійдіть, щоб керувати бізнесом онлайн"
+
 # atouts
-atous_title = "Простий і ефективний додаток"
-atous_description = "Додаток Weebi надає всі інструменти, необхідні сучасному менеджеру: відстеження запасів, керування балансом клієнтів, виставлення рахунків та багато іншого!"
-atouts_1_subtitle = "Поліпшення продажів"
-atouts_1_description = "Додаток полегшує відстеження оплати та отримання"
-atouts_2_subtitle = "Тисячі посилань"
-atouts_2_description = "Каталог товарів може містити понад десять тисяч посилань на товари без уповільнення"
+atous_title = "Простий і ефективний застосунок"
+atous_description = "Weebi дає сучасному керівнику всі потрібні інструменти: облік складу, баланси клієнтів, виставлення рахунків і багато іншого."
+
+atouts_1_subtitle = "Кращі продажі"
+atouts_1_description = "Застосунок спрощує оплату та облік квитанцій"
+atouts_2_subtitle = "Тисячі позицій"
+atouts_2_description = "Каталог може містити понад десять тисяч товарів без уповільнення"
 atouts_3_subtitle = "Лояльність клієнтів"
-atouts_3_description = "Надайте кредит клієнту в один клік"
+atouts_3_description = "Надайте клієнту кредит одним натисканням"
+
 # utilisations
-utilisations_exemple_1 = "Бінта з групи Sell Sellal"
-utilisations_exemple_2 = "Ще один учасник групи Sell Sellal"
-utilisations_2_subtitle = "В магазині"
-utilisations_2_description = "Weebi також використовується місцевими підприємствами, такими як пекарні, косметичні та пральні..."
-utilisations_text_image_1 = "Конфігурація комплекту Weebi у пекарні \"Chez Matisse\" в Дакарі - Бургіба"
-utilisations_text_image_2 = "Перший тест у магазині Dian & Thierno у Фенетре Мермоз у Дакарі"
-utilisations_text_image_3 = "Перше використання Weebi в магазині в Абіджані"
+utilisations_exemple_1 = "Binta з групи Sell Sellal"
+utilisations_exemple_2 = "Ще одна учасниця групи Sell Sellal"
+utilisations_exemple_3 = "Sabrina на місці"
+
+utilisations_2_subtitle = "У крамниці"
+utilisations_2_description = "Weebi також використовують місцеві бізнеси: пекарні, магазини косметики, пральні..."
+
+utilisations_text_image_1 = "Налаштування комплекту Weebi в пекарні Chez Matisse в Дакарі, Bourguiba"
+utilisations_text_image_2 = "Перше випробування в крамниці Dian і Thierno у Fenetre Mermoz, Дакар"
+utilisations_text_image_3 = "Перше використання Weebi в крамниці в Абіджані"
+
 # apercu
-apercu_title = "Попередній перегляд"
-apercu_description = "На мобільному телефоні або на ПК/mac програма адаптується до ваших потреб"
+apercu_title = "Огляд"
+apercu_description = "На телефоні чи на комп'ютері застосунок підлаштовується під ваші потреби"
+
 # fonctionnalites
-fonctionnalites_section_title = "Функції"
-fonctionnalites_section_description = "Відкрийте для себе функції, які роблять Weebi ідеальним інструментом для вашого бізнесу"
+fonctionnalites_section_title = "Можливості"
+fonctionnalites_section_description = "Ознайомтеся з можливостями, завдяки яким Weebi підходить для вашого бізнесу"
+
 fonctionnalites_title = "Простий дизайн"
-fonctionnalites_description = "Немає конфігурації для налаштування"
+fonctionnalites_description = "Немає складних налаштувань"
+
 fonctionnalites_maj_title = "РЕГУЛЯРНІ ОНОВЛЕННЯ"
-fonctionnalites_maj_description = "Додаток Weebi постійно збагачується новими функціями.У вас є потреба?Запитуйте, доставимо!"
-fonctionnalites_rg_title = "Графічний звіт"
-fonctionnalites_rg_description = "Додаток надає широкий набір графіків і показників для відстеження ефективності вашого бізнесу"
-fonctionnalites_cp_wtsp_title = "СУМІСНІСТЬ З WHATSAPP"
-fonctionnalites_cp_wtsp_description = "Додаток Weebi, інтегрований безпосередньо з WhatsApp, дозволяє легко ділитися пропозиціями/рахунками-фактурами на бажаному каналі ваших клієнтів"
-# telechargement
-telechargement_title = "Безкоштовне завантаження без пробного періоду"
-telechargement_description = "Додаток Weebi безкоштовний і працює в автономному режимі.Незабаром ми запропонуємо підписку на синхронізацію даних.Дозволяє віддалено відстежувати діяльність магазину та/або керувати декількома точками продажу."
+fonctionnalites_maj_description = "Weebi постійно доповнюється новими можливостями. Є потреба? Скажіть нам, і ми її реалізуємо."
+
+fonctionnalites_rg_title = "Графічні звіти"
+fonctionnalites_rg_description = "Застосунок дає широкий набір графіків і показників, щоб стежити за результатами бізнесу"
+
+fonctionnalites_cp_wtsp_title = "СУМІСНІСТЬ ІЗ WHATSAPP"
+fonctionnalites_cp_wtsp_description = "Пряма інтеграція з WhatsApp дає змогу легко надсилати пропозиції та рахунки каналом, яким користуються ваші клієнти"
+
+fonctionnalites_offline_title = "РОБОТА ОФЛАЙН"
+fonctionnalites_offline_description = "Працюйте офлайн з будь-якого пристрою"
+
+fonctionnalites_thermal_title = "Друк чеків"
+fonctionnalites_thermal_description = "Друкуйте чеки на термопринтерах"
+
+# telechargement / pricing
+
+telechargement_title = "Ціна"
+telechargement_description = "Одна ліцензія Premium для зростання — і бухгалтерія OHADA на замовлення"
+
+pricing_table_feature = "Пропозиція"
+pricing_table_solo_conf = "Конфіденційно"
+pricing_table_solo_cloud = "Solo"
+pricing_table_entreprise = "Підприємство"
+pricing_table_premium = "Premium"
+
+pricing_scroll_hint = "Проведіть пальцем або скористайтеся стрілками, щоб порівняти плани"
+pricing_scroll_prev = "Прокрутити таблицю цін ліворуч"
+pricing_scroll_next = "Прокрутити таблицю цін праворуч"
+pricing_table_aria = "Порівняння тарифних планів"
+pricing_premium_badge = "Повний набір"
+pricing_premium_all_included = "Усе включено"
+pricing_feature_all = "Повний набір функцій"
+pricing_feature_all_hint = "Віддалене стеження, кілька крамниць і додаткові можливості"
+pricing_solo_all_features = "Базові (офлайн)"
+pricing_entreprise_all_features = "Хмара"
+pricing_feature_offline = "Робота на 100% офлайн"
+pricing_solo_cloud_backup_label = "За бажанням"
+pricing_included = "Включено"
+pricing_not_included = "Не включено"
+pricing_not_applicable = "—"
+
+pricing_solo_offline_feature = "Робота на 100% офлайн (конфіденційно)"
+pricing_solo_cloud_backup_optional = "Хмарне резервне копіювання за бажанням"
+pricing_sync_label = "Хмарна синхронізація даних"
+pricing_license_note = "Віддалене стеження та керування кількома крамницями потребують ліцензії Premium."
+pricing_buy_license_cta = "Купити Premium"
+pricing_payment_terms = "Одноразова оплата, без підписки"
+pricing_price_license_suffix = " / користувач"
+
+pricing_addon_aria = "Опція на замовлення"
+pricing_addon_eyebrow = "На замовлення — для всіх"
+pricing_addon_title = "Фінансова звітність SYSCOHADA"
+pricing_addon_subtitle = "Мінімальна система касових операцій — одноразова покупка на фінансовий рік (Solo або Premium)"
+pricing_syscohada_price_value = "1,900"
+pricing_syscohada_price_currency = "FCFA"
+pricing_syscohada_payment_terms = "за фінансовий рік"
+
+pricing_feature_assistance = "Підтримка"
+pricing_solo_assistance = "Спільнота + електронна пошта"
+pricing_entreprise_assistance = "Пряма лінія"
+pricing_premium_assistance = "Пріоритетне опрацювання"
+pricing_feature_dashboard = "Панель і графіки"
+pricing_feature_advanced_dashboard = "Розширена панель (ML і ШІ)"
+pricing_feature_accounting_export = "Бухгалтерський експорт"
+
+pricing_feature_price = "Ціна"
+pricing_solo_conf_price = "Безкоштовно"
+pricing_solo_cloud_price = "Безкоштовно"
+pricing_entreprise_price_value = "14"
+pricing_entreprise_price_currency = "€"
+pricing_premium_price_value = "14"
+pricing_premium_price_currency = "€"
+pricing_license_unavailable = "Недоступно"
+pricing_license_unavailable_reason = "У вашій країні ліцензії на програмне забезпечення класифікуються як оподатковувані послуги. Ми працюємо над тим, щоб ці плани стали доступними."
+
+pricing_feature_users = "Користувачі"
+utilisateur_singular = "користувач"
+utilisateur_plural = "Користувачі"
+pricing_solo_conf_users = "1"
+pricing_solo_cloud_users = "1"
+pricing_entreprise_users = "Без обмежень"
+pricing_premium_users = "Без обмежень"
+
+pricing_feature_backup = "Резервне копіювання даних"
+pricing_solo_conf_backup = "❌"
+pricing_solo_cloud_backup = "✅"
+pricing_entreprise_backup = "✅"
+pricing_premium_backup = "✅"
+
+
+pricing_feature_remote = "Віддалене стеження"
+pricing_solo_conf_remote = "❌"
+pricing_solo_cloud_remote = "❌"
+pricing_entreprise_remote = "✅"
+pricing_premium_remote = "✅"
+
+pricing_feature_multi = "Керування кількома крамницями"
+pricing_solo_conf_multi = "❌"
+pricing_solo_cloud_multi = "❌"
+pricing_entreprise_multi = "✅"
+pricing_premium_multi = "✅"
+
 # demo
-demo_title = "Демонстрації та навчальні посібники"
-demo_wolof_create_article = "Create an article (Wolof)"
-demo_wolof_cash_sale = "Make a sale (Wolof)"
-demo_tuto_1_title = "Article management - creation and import"
-demo_tuto_2_title = "Article size management - rice by bag or retail"
-demo_tuto_3_title = "Stock and purchasing management"
-demo_tuto_4_title = "Credit sales"
-demo_see_a_video = "Подивіться відео"
+
+demo_title = "Демонстраційні відео"
+demo_wolof_create_article = "Створити товар (волоф)"
+demo_wolof_cash_sale = "Зробити продаж (волоф)"
+demo_tuto_1_title = "Керування товарами — створення та імпорт"
+demo_tuto_2_title = "Керування фасуванням — рис мішком або вроздріб"
+demo_tuto_3_title = "Склад і закупівлі"
+demo_tuto_4_title = "Продаж у кредит"
+demo_see_a_video = "Дивитися відео"
+
 # reportages
+
 reportages_title = "Телерепортажі"
+
 # pressesetradio
-pressesetradio_title = "Преса і радіо"
-pressesetradio_read_article = "Прочитайте статтю"
+
+pressesetradio_title = "Преса та радіо"
+pressesetradio_read_article = "Читати статтю"
+
 # temoignages
-temoignages_title = "НАШІ КЛІЄНТИ ГОВОРЯТЬ"
-temoignages_1_description = "Nyara — магазин косметики з 3000 посиланнями на товари.Команда Weebi супроводжувала нас у налаштуванні каталогу та налаштування спеціальних інформаційних панелей."
-temoignages_2_description = "Нам потрібен був касовий апарат, щоб швидко розпочати бізнес дистанційного харчування.Наші команди миттєво перейшли до Weebi, що дозволило нам зосередитися на нашому основному бізнесі."
-temoignages_3_description = "Weebi дозволив нам збільшити продажі завдяки реалізації клієнтських кредитів в 1 клік."
+
+temoignages_title = "НАШІ КЛІЄНТИ РОЗПОВІДАЮТЬ"
+temoignages_1_description = "Nyara — крамниця косметики з 3 000 товарними позиціями. Команда Weebi допомогла нам налаштувати каталог і окремі панелі."
+temoignages_2_description = "Нам була потрібна каса, щоб швидко запустити віддалений кейтеринг. Команди освоїли Weebi майже одразу, тож ми зосередилися на основній справі."
+temoignages_3_description = "Weebi допоміг нам збільшити продажі завдяки кредиту для клієнтів в одне натискання."
+
 # foireauquestions
-foireauquestions_title = "FAQ"
-foireauquestions_description = "Ось відповіді на запитання, які нам задають найчастіше."
+
+foireauquestions_title = "Поширені запитання"
+foireauquestions_description = "Ось відповіді на запитання, які нам ставлять найчастіше."
+
 foireauquestions_1_title = "ЯК ДОВГО Я МОЖУ КОРИСТУВАТИСЯ WEEBI БЕЗКОШТОВНО?"
-foireauquestions_1_description = "Завжди.Вам потрібно лише підписатися, якщо ви хочете синхронізувати свої дані."
-foireauquestions_2_title = "ЧИ МОЖУ Я ВИКОРИСТОВУВАТИ ЙОГО В КІЛЬКОХ ТОЧКАХ ПРОДАЖУ?"
-foireauquestions_2_description = "Так, це можливо, але для цього потрібна синхронізація даних, для чого потрібна підписка."
+foireauquestions_1_description = "Завжди. Платна підписка потрібна лише якщо ви хочете синхронізувати дані."
+
+foireauquestions_2_title = "ЧИ МОЖНА ВИКОРИСТОВУВАТИ КІЛЬКА ТОЧОК ПРОДАЖУ?"
+foireauquestions_2_description = "Так, але для цього потрібна синхронізація даних, а отже платний план."
+
 foireauquestions_3_title = "ЯКІ АКСЕСУАРИ СУМІСНІ?"
-foireauquestions_3_description = "Мобільний додаток Weebi може підключатися до всіх типів термопринтерів Bluetooth.Його також можна підключити до цифрових ваг через Bluetooth, щоб прискорити зважування продукту.На мобільному телефоні камера телефону служить зчитувачем штрих-кодів, і її можна інтегрувати з існуючим зчитувачем на ПК/Mac."
-foireauquestions_4_title = "ЯК Я МОЖУ НАЛАШТУВАТИ КАТАЛОГ ПРОДУКЦІЇ?"
-foireauquestions_4_description = "Створення/оновлення/видалення продукту здійснюється безпосередньо з програми.Є можливість імпортувати каталог продукції з файлу Excel.У додатку доступна модель файлу та підручник.Також є можливість завантажити старий каталог продукції Weebi в 1 клік."
-foireauquestions_5_title = "ЧИ ДОЗВОЛЯЄ WEEBI ВІДСТЕЖУВАТИ РІВЕНЬ АКЦІЙ?"
-foireauquestions_5_description = "Так, Weebi дозволяє відстежувати акції та надає такі інструменти керування, як записи та виходи з акції."
+foireauquestions_3_description = "Мобільний застосунок Weebi підключається до всіх типів термопринтерів Bluetooth. Його також можна з'єднати з електронними вагами через Bluetooth, щоб швидше зважувати товари. На телефоні камера працює як сканер штрихкодів, а на комп'ютері можна підключити наявний сканер."
+
+foireauquestions_4_title = "ЯК НАЛАШТУВАТИ КАТАЛОГ ТОВАРІВ?"
+foireauquestions_4_description = "Створення, оновлення та видалення товару виконується безпосередньо в застосунку. Каталог можна імпортувати з файлу Excel. Зразок файлу та інструкція є в застосунку. Старий каталог Weebi також можна завантажити одним натисканням."
+
+foireauquestions_5_title = "ЧИ ДОЗВОЛЯЄ WEEBI СТЕЖИТИ ЗА РІВНЕМ ЗАПАСІВ?"
+foireauquestions_5_description = "Так. Weebi дає змогу стежити за складом і надає інструменти обліку, зокрема надходження та видаток."
+
+# FAQ page (content from mobile app)
+articles = "Товари"
+stock = "Склад"
+ventes = "Продажі"
+ticketsUpper = "Квитки"
+contactsUpper = "Контакти"
+lesAccessoires = "Аксесуари"
+synchronisation = "Синхронізація"
+menu = "Меню"
+importerDesDonnees = "Імпортувати дані"
+exporterDesDonnees = "Експортувати дані"
+
+faq_page_sommaire = "Зміст"
+faq_page_intro_title = "Вступ"
+faq_page_intro_content = """Спочатку про основні розділи:
+
+- Розділ **Товари** дає змогу налаштувати каталог проданих і куплених позицій і стежити за складом.
+- Розділ **Контакти** дає змогу налаштувати клієнтів і постачальників. У ньому можна записати внесок і стежити за балансом.
+- Продажі та закупівлі вводяться в розділах з тими самими назвами.
+- Щойно продаж підтверджено, застосунок створює квиток з усіма деталями: загальна сума, решта, ім'я клієнта.
+- Усі квитанції є в розділі **Квитки**: продажі, закупівлі, рух складу (надходження, видаток і інвентаризація) та платежі на рахунок."""
+
+faq_page_articles_catalogue = """У розділі **Товари** можна створювати, редагувати та видаляти товари.
+
+Щоб імпортувати кілька товарів із файлу excel/csv/json, перейдіть до: **Меню** → **Імпортувати дані**."""
+faq_page_articles_creer = """Демонстраційні відео:
+
+- [Створити товар (французьке відео)](https://youtu.be/3qmF9trudBI)
+- [Створити фасування товару (французьке відео)](https://youtu.be/PJwbEkuRowU)
+- [Створити товар (відео волоф)](https://youtu.be/Ng8LgFdHAY)"""
+faq_page_articles_panier = """Кошик товарів дає змогу об'єднати кілька позицій в одну.
+
+Приклад: дуже солодкий кавовий кошик з однієї порції кави та x3 пакетиків цукру по 25 г.
+
+На загальну ціну кошика можна застосувати знижку."""
+
+faq_page_stock_suivre = """Візьмімо для прикладу горіх коли. Уявіть, що в крамниці 300 горіхів.
+
+Щоб їх було легше продавати, запропонуйте різні роздрібні ціни: поштучно, по 6, по 100.
+
+Щоб узгодити склад у застосунку: створіть один товар «горіх коли», а потім підтовари в ньому. Під час продажу оберіть потрібне фасування (одиниця, x6, x100).
+
+Застосунок сам порахує загальний залишок."""
+faq_page_stock_entree = """Демонстраційне відео:"""
+faq_page_stock_config = """Щоб задати початковий запас або виправити рівень складу, перейдіть до подань **Інвентаризація**, **Надходження** або **Видаток**.
+
+Закупівля фіксує витрату і надходження на склад. Продаж фіксує надходження грошей і видаток зі складу."""
+faq_page_stock_inventaire = """Панель **Склад** показує рух за день, за місяць і за вибраний період.
+
+Цю статистику можна відфільтрувати за проміжком часу (наприклад, з 12:00 до 18:00)."""
+
+faq_page_ventes_faire = """Демонстраційне відео (волоф):"""
+faq_page_ventes_ajouter = """Щоб увести продаж, додайте до кошика принаймні один товар.
+
+- Коротке натискання додає x1 одиницю.
+- Довге натискання додає велику кількість (наприклад, 100) або кількість із комою (наприклад, 1,5).
+- Потім натисніть стрілку внизу праворуч, щоб перейти до наступного екрана."""
+faq_page_ventes_panier = """У поданні кошика можна змінити кількість доданих товарів.
+
+- Проведіть товар горизонтально, щоб прибрати його з кошика
+- Змініть кількість довгим натисканням
+- Натисніть кнопку видалення, щоб спорожнити весь кошик"""
+faq_page_ventes_client = """Вибір клієнта дає змогу запропонувати оплату в кредит і зберегти історію покупок.
+
+Щоб відкрити картку вибраного клієнта, скористайтеся довгим натисканням.
+
+Якщо контакт не вибрано, продаж буде записано на випадкового покупця."""
+faq_page_ventes_paiement = """**Готівка**: оберіть спосіб оплати «готівка» і підтвердьте. Введіть отриману суму, застосунок порахує решту.
+
+**Електронна оплата**: операція відбувається поза Weebi, але буде відокремлена від готівкових надходжень.
+
+**У кредит**: за замовчуванням продаж у кредит не обмежено. Можна задати максимальний овердрафт для кожного клієнта."""
+
+faq_page_tickets_effacer = """У разі помилки квиток можна деактивувати, а не видаляти."""
+
+faq_page_contacts_video = """Демонстраційне відео (створити контакт):"""
+faq_page_contacts_config = """Контакти можна створювати, редагувати та видаляти в розділі **Контакти**.
+
+Щоб імпортувати кілька контактів із файлу excel/csv/json, перейдіть до: **Меню** → **Імпортувати дані**."""
+faq_page_contacts_soldes = """Якщо баланс клієнта недостатній, клієнт не може купувати в кредит.
+
+Щоб збільшити баланс, зробіть платіж із картки контакту. Записаний продаж у кредит зменшує баланс.
+
+Щоб обмежити борги, можна задати максимальний дозволений овердрафт для кожного клієнта.
+
+**Баланс** = внески − продажі в кредит + дозволений овердрафт"""
+
+faq_page_imprimante = """Застосунок Weebi підключається до термопринтера Bluetooth на iOS і Android.
+
+Наголоси та спеціальні символи термопринтери не підтримують — не використовуйте їх у назвах товарів каталогу."""
+faq_page_barcode = """На телефоні камера працює як сканер і автоматично розпізнає штрихкоди."""
+
+faq_page_synchro_sauvegarde = """Weebi працює офлайн, але невдовзі дасть змогу зберігати дані онлайн.
+
+А поки що радимо регулярно робити резервні копії з: **Меню** → **Експортувати дані**."""
+faq_page_synchro_multipdv = """Коли з'явиться синхронізація, ви зможете використовувати кілька точок продажу."""
+
+faq_page_console_title = "Вебконсоль і оплата ліцензій"
+faq_page_console_content = """**Вебконсоль** Weebi дає змогу адмініструвати підприємство та оплачувати ліцензії.
+
+Увійдіть на [webapp.prd.weebi.com](https://cloud.weebi.com/), щоб створити обліковий запис, керувати крамницями, користувачами та оформити хмарні плани."""
+
 # telechargement
-telechargement_title_2 = "Завантажте зараз"
-telechargement_description_2 = "Безкоштовно без пробного періоду."
+
+telechargement_title_2 = "Завантажити зараз"
+telechargement_description_2 = "Безкоштовно, без пробного періоду."
+
 # footer
+
 privacy_policy = "Політика конфіденційності"
 build_with_love = "Зроблено з"
+
 # 404 page
-page_not_found_title = "Сторінка не знайдена"
-page_not_found_description = "На жаль, сторінка, яку ви шукаєте, недоступна.Можливо, його було переміщено або видалено."
-go_to_home = "Перейдіть на головну сторінку"
+page_not_found_title = "Сторінку не знайдено"
+page_not_found_description = "На жаль, сторінки, яку ви шукаєте, немає. Її могли перемістити або видалити."
+go_to_home = "На головну"
 popular_pages = "Популярні сторінки"
+user_guide_available_in = "Посібник користувача доступний лише"
+
+# newsletter
+newsletter_title = "Будьте в курсі"
+newsletter_description = "Підпишіться на розсилку, щоб отримувати новини та оновлення Weebi."
+newsletter_email_placeholder = "Ваша електронна адреса"
+newsletter_subscribe_button = "Підписатися"
+newsletter_success = "Дякуємо! Ви підписалися на нашу розсилку."
+newsletter_error_email_required = "Введіть адресу електронної пошти."
+newsletter_error_email_invalid = "Введіть дійсну адресу електронної пошти."
+newsletter_error_already_subscribed = "Ця адреса вже підписана на розсилку."
+newsletter_error_generic = "Сталася помилка. Спробуйте пізніше."
+newsletter_error_network = "Помилка з'єднання. Перевірте інтернет і спробуйте ще раз."

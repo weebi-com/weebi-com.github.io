@@ -550,6 +550,14 @@ defaultContentLanguageInSubdir = true
     languageName = 'Uyghur'
     [languages.ug.params]
       Description = "Weebi privacy policy in Uyghur"
+  [languages.uk]
+    languageCode = 'uk-UA'
+    title = 'Weebi: Політика конфіденційності'
+    contentDir = 'content/uk'
+    disabled = false
+    languageName = 'Ukrainian'
+    [languages.uk.params]
+      Description = "Політика конфіденційності Weebi"
   [languages.vi]
     languageCode = 'vi-VN'
     title = 'Weebi: Bán hàng, tồn kho và công nợ khách hàng tại Dakar'

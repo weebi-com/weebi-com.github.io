@@ -27,13 +27,13 @@ except ImportError:
     from googletrans import Translator
 
 # Languages to translate (excluding 'en' and 'fr' which already exist)
-# Removed: iu, nb, tk, tt, uk, ur, uz (translation service failures)
+# Removed: iu, nb, tk, tt, ur, uz (translation service failures)
 LANGUAGES_TO_TRANSLATE = [
     'af', 'am', 'ar', 'az', 'bg', 'bn', 'bs', 'ca', 'cs', 'da', 'de', 'el', 'es', 'et',
     'fa', 'fi', 'gl', 'ha', 'he', 'hi', 'hr', 'ht', 'hu', 'hy', 'id', 'is', 'it',
     'ja', 'ka', 'kk', 'km', 'ko', 'ku', 'ky', 'lt', 'lv', 'mk', 'ml', 'ms', 'my',
     'ne', 'nl', 'no', 'pl', 'ps', 'pt', 'ro', 'ru', 'sd', 'sk', 'sl', 'so', 'sq', 'sr',
-    'sv', 'ta', 'th', 'tr', 'ug', 'vi', 'zh'
+    'sv', 'ta', 'th', 'tr', 'ug', 'uk', 'vi', 'zh'
 ]
 
 # Language code mapping for googletrans (some codes need adjustment)
